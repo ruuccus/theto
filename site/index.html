@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Theto · The AI tutor that draws with you</title>
+<meta name="description" content="Theto is an AI tutor with a whiteboard. It talks through ideas, draws alongside you, and helps you practice until things click. Join the waitlist.">
+<meta name="theme-color" content="#050D24">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Shared shapes -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="mark" viewBox="6 16 52 38">
+    <path d="M10 31c1 7 6 11 12 11h20c7 0 12-5 12-11s-5-11-11-11h-2a10 10 0 0 0-19 2c-6-1-12 3-12 9Z" fill="currentColor" opacity=".55"/>
+    <path d="M16 33c7 0 11 2 16 6 5-4 9-6 16-6v12c-7 0-12 2-16 6-4-4-9-6-16-6Z" fill="currentColor"/>
+  </symbol>
+</svg>
+
+<header class="top glass">
+  <a class="brand" href="/" aria-label="Theto home"><svg aria-hidden="true"><use href="#mark"/></svg>Theto</a>
+  <div class="top-actions">
+    <button class="top-link" type="button" data-film>Watch the film</button>
+    <a class="top-link" href="https://theto.joelr2.chatgpt.site/demo/biology">Biology lesson</a>
+    <a class="btn btn-main btn-small" href="#join">Join the waitlist</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero">
+  <h1><span>Let’s put it</span> <span>on the board.</span></h1>
+
+  <div class="hero-copy">
+    <p class="lede">Meet Theto, your AI tutor that talks through ideas, draws alongside you, and helps you practice until things click.</p>
+    <div class="actions">
+      <a class="btn btn-main" href="#join">Join the waitlist</a>
+      <a class="btn btn-soft" href="https://theto.joelr2.chatgpt.site/demo/biology">Try the biology lesson</a>
+    </div>
+    <p class="small">Theto is in testing. Be first to hear when it opens.</p>
+  </div>
+
+  <div class="board glass" id="board">
+    <div class="board-head">
+      <p class="board-q" id="board-q">Circle the cell with a nucleus.</p>
+      <button class="wipe" id="wipe" type="button" hidden aria-label="Wipe the board">Wipe</button>
+    </div>
+    <div class="cells" role="group" aria-labelledby="board-q">
+      <button class="cell" type="button" data-cell="prokaryote" aria-label="Choose the long cell with loose, tangled DNA">
+        <svg viewBox="0 0 320 280" aria-hidden="true">
+          <g transform="rotate(-20 160 135)">
+            <g class="ln teal" stroke-width="5">
+              <path d="M48 118C20 112 18 140-4 130M46 138C20 140 18 166-6 160M52 158C30 168 30 190 8 192"/>
+              <path d="M92 74V56M122 70V52M152 70V52M182 70V52M212 72V54M92 196v18M122 200v18M152 200v18M182 200v18M212 198v18"/>
+            </g>
+            <rect x="46" y="72" width="232" height="126" rx="63" fill="#00A583"/>
+            <rect x="60" y="86" width="204" height="98" rx="49" fill="#B5F5E0"/>
+            <path class="ln teal" stroke-width="5" d="M112 142C98 104 150 98 160 132S206 168 214 134 172 100 156 122 118 172 146 164 214 112 186 112 126 134 136 152 196 166 200 148"/>
+            <g fill="#00A583"><circle cx="86" cy="122" r="5"/><circle cx="90" cy="156" r="5"/><circle cx="236" cy="118" r="5"/><circle cx="240" cy="150" r="5"/><circle cx="222" cy="168" r="4"/></g>
+          </g>
+        </svg>
+      </button>
+      <button class="cell" type="button" data-cell="eukaryote" aria-label="Choose the round cell with a dark centre">
+        <svg viewBox="0 0 320 280" aria-hidden="true">
+          <path d="M34 144C26 66 90 18 162 20s128 48 126 122-54 118-130 118S42 222 34 144Z" fill="#6A3DE8"/>
+          <path d="M47 144C40 74 98 32 162 33s115 44 113 109-50 105-117 105S54 214 47 144Z" fill="#DDD0FF"/>
+          <circle cx="146" cy="138" r="54" fill="#6A3DE8"/><circle cx="146" cy="138" r="45" fill="#B79BFF"/><circle cx="156" cy="146" r="18" fill="#4A1FC0"/>
+          <path class="ln" stroke="#4A1FC0" stroke-width="4" d="M112 128c10-18 24 6 36-14s26 2 32-4M116 156c10 10 18-4 24 10"/>
+          <g fill="#FF8A5C"><ellipse cx="232" cy="92" rx="27" ry="16" transform="rotate(38 232 92)"/><ellipse cx="206" cy="208" rx="27" ry="16" transform="rotate(-24 206 208)"/><ellipse cx="82" cy="78" rx="24" ry="14" transform="rotate(-40 82 78)"/></g>
+          <g class="ln" stroke="#B33A10" stroke-width="4"><path d="M216 82l10 0 2 12 10-4 4 12 8-2"/><path d="M190 216l6-10 8 8 6-12 8 6 6-10"/><path d="M68 90l4-12 9 5 3-13 9 1"/></g>
+          <path class="ln" stroke="#275DBA" stroke-width="6" d="M214 124q22 24 4 54M230 122q24 28 4 60M246 122q22 32 2 60"/>
+        </svg>
+      </button>
+    </div>
+    <p class="board-a" id="board-a" role="status" aria-live="polite">Draw with your cursor or finger.</p>
+    <svg class="ink" id="ink" aria-hidden="true"></svg>
+  </div>
+</section>
+
+<!-- The film's first act, pinned. Scrolling picks the shot; each shot plays at its own pace. -->
+<section class="prologue" id="prologue" aria-labelledby="film-h">
+  <div class="stage">
+    <video class="shot" data-src="https://theto.joelr2.chatgpt.site/theto-what-if-film-v2.mp4" muted playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+    <div class="beats">
+      <p class="beat on">For generations, we’ve filled notebooks.</p>
+      <p class="beat">But sometimes, you’re still staring at the page.</p>
+      <div class="beat">
+        <h2 id="film-h">What if the page answered?</h2>
+        <button class="btn btn-main" type="button" data-film>Watch the 38-second film</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="talk scene" data-shot="21.35,23.35" aria-labelledby="talk-h">
+  <video class="shot" data-src="https://theto.joelr2.chatgpt.site/theto-what-if-film-v2.mp4" muted playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+  <h2 id="talk-h">Talk it through.</h2>
+  <div class="talk-body glass">
+    <blockquote id="explain" aria-live="polite">All living things are made of cells, and new cells come from existing ones. Both types have DNA, but only one keeps it inside a nucleus.</blockquote>
+    <button class="btn btn-soft" id="another" type="button">Explain another way</button>
+  </div>
+</section>
+
+<section class="draw" aria-labelledby="draw-h">
+  <div class="draw-head">
+    <h2 id="draw-h">Draw it out.</h2>
+    <p>Click any part. Find out what it is and what it does.</p>
+  </div>
+  <div class="draw-body">
+    <div class="diagram-card glass">
+    <svg class="diagram" id="diagram" viewBox="0 0 720 620" role="img" aria-label="Diagram of an animal cell showing its membrane, nucleus, Golgi apparatus, cytoplasm, rough ER and a mitochondrion">
+      <g data-part="membrane"><path d="M42 318C26 140 190 34 364 38s316 104 312 280-148 270-326 268S58 480 42 318Z" fill="#00A583"/></g>
+      <g data-part="cytoplasm"><path d="M66 318C52 156 200 58 364 62s292 96 288 256-138 246-302 244S80 466 66 318Z" fill="#C9F9EA"/>
+        <g fill="#00A583"><circle cx="300" cy="112" r="6"/><circle cx="334" cy="98" r="6"/><circle cx="372" cy="116" r="6"/><circle cx="410" cy="98" r="6"/><circle cx="446" cy="122" r="6"/><circle cx="130" cy="380" r="7"/><circle cx="156" cy="412" r="7"/><circle cx="116" cy="340" r="6"/><circle cx="560" cy="440" r="14"/><circle cx="596" cy="404" r="8"/></g></g>
+      <g data-part="er"><ellipse cx="560" cy="283" rx="78" ry="128" fill="transparent"/><g class="ln" stroke="#275DBA" stroke-width="12"><path d="M474 190q76 92 0 190"/><path d="M506 178q88 104 0 212"/><path d="M538 168q96 116 0 230"/></g>
+        <g fill="#275DBA"><circle cx="602" cy="214" r="6"/><circle cx="612" cy="246" r="6"/><circle cx="616" cy="280" r="6"/><circle cx="612" cy="314" r="6"/><circle cx="602" cy="346" r="6"/></g></g>
+      <g data-part="nucleus"><circle cx="340" cy="284" r="118" fill="#6A3DE8"/><circle cx="340" cy="284" r="102" fill="#C9B5FF"/>
+        <path class="ln" stroke="#6A3DE8" stroke-width="7" d="M262 260c18-44 48 8 70-30s54-6 76-14M260 312c22 24 34-14 56 16s30 32 60 28M396 250c22 10 24 40 8 60"/>
+        <circle cx="352" cy="290" r="36" fill="#4A1FC0"/></g>
+      <g data-part="golgi"><ellipse cx="248" cy="472" rx="118" ry="56" fill="transparent"/><g class="ln" stroke="#E0317C" stroke-width="13"><path d="M172 432q62 62 148 20"/><path d="M168 458q66 66 156 20"/><path d="M172 486q66 60 146 18"/></g>
+        <g fill="#E0317C"><circle cx="346" cy="470" r="9"/><circle cx="350" cy="500" r="7"/><circle cx="152" cy="448" r="8"/></g></g>
+      <g data-part="mito"><ellipse cx="452" cy="478" rx="74" ry="40" transform="rotate(-18 452 478)" fill="#B33A10"/><ellipse cx="452" cy="478" rx="65" ry="31" transform="rotate(-18 452 478)" fill="#FF9A70"/>
+        <path class="ln" stroke="#B33A10" stroke-width="7" d="M400 500l12-20 16 18 12-32 18 26 12-32 18 22 12-22"/></g>
+      <g data-part="mito" data-extra><ellipse cx="168" cy="204" rx="62" ry="33" transform="rotate(-48 168 204)" fill="#B33A10"/><ellipse cx="168" cy="204" rx="54" ry="25" transform="rotate(-48 168 204)" fill="#FF9A70"/>
+        <path class="ln" stroke="#B33A10" stroke-width="6" d="M138 240l4-22 18 8 2-26 18 8 2-24 14 2"/></g>
+      <path id="ring" class="ln" stroke="#FF7A52" stroke-width="9" pathLength="1"/>
+    </svg>
+    <button class="whole" id="whole" type="button" hidden>See the whole cell</button>
+    <div class="explain-part" id="part-panel" aria-live="polite">
+      <h3 id="part-name"></h3>
+      <p id="part-text"></p>
+    </div>
+    <span class="tag" id="tag" aria-hidden="true"></span>
+    </div>
+    <ul class="parts glass" id="parts">
+      <li><button type="button" data-pick="membrane" aria-pressed="false"><b>Cell membrane</b><span>Controls entry and exit</span></button></li>
+      <li><button type="button" data-pick="nucleus" aria-pressed="false"><b>Nucleus</b><span>Stores most cell DNA</span></button></li>
+      <li><button type="button" data-pick="golgi" aria-pressed="false"><b>Golgi apparatus</b><span>Sorts and ships proteins</span></button></li>
+      <li><button type="button" data-pick="cytoplasm" aria-pressed="false"><b>Cytoplasm</b><span>Surrounds organelles</span></button></li>
+      <li><button type="button" data-pick="er" aria-pressed="false"><b>Rough ER</b><span>Helps make proteins</span></button></li>
+      <li><button type="button" data-pick="mito" aria-pressed="false"><b>Mitochondrion</b><span>Produces ATP</span></button></li>
+    </ul>
+  </div>
+</section>
+
+<section class="click scene" data-shot="29.1,31.05" aria-labelledby="practice-h">
+  <video class="shot" data-src="https://theto.joelr2.chatgpt.site/theto-what-if-film-v2.mp4" muted playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+  <h2 id="practice-h">Practice until it clicks.</h2>
+  <div class="quiz glass">
+    <p class="quiz-q" id="quiz-q">A muscle cell needs a lot of energy. Which part would you expect to find many of?</p>
+    <div class="options" role="group" aria-labelledby="quiz-q">
+      <button type="button" data-note="Not this one. The nucleus stores DNA. Which part produces ATP?">Nuclei</button>
+      <button type="button" data-right data-note="That’s it. Mitochondria produce ATP, the energy a cell runs on.">Mitochondria</button>
+      <button type="button" data-note="Not this one. The Golgi sorts and ships proteins. Which part produces ATP?">Golgi apparatus</button>
+    </div>
+    <div class="quiz-foot">
+      <p class="quiz-a" id="quiz-a" role="status" aria-live="polite"></p>
+      <a class="btn btn-soft" href="https://theto.joelr2.chatgpt.site/demo/biology">Keep going</a>
+    </div>
+  </div>
+</section>
+
+<section class="join" id="join" aria-labelledby="join-h">
+  <div>
+    <h2 id="join-h">Ready when you are.</h2>
+    <p>Leave your name and email and we’ll let you know when Theto is ready to try.</p>
+  </div>
+  <form id="join-form" class="glass" name="waitlist" method="POST" data-netlify="true" netlify-honeypot="company">
+    <input type="hidden" name="form-name" value="waitlist">
+    <p hidden><label>Leave this empty <input name="company" tabindex="-1" autocomplete="off"></label></p>
+    <label for="name">Name</label>
+    <input id="name" name="name" maxlength="100" autocomplete="name" required>
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" maxlength="254" autocomplete="email" required>
+    <button class="btn btn-main" type="submit">Join the waitlist</button>
+    <p id="join-result" role="status" aria-live="polite"></p>
+  </form>
+</section>
+</main>
+
+<footer>
+  <div class="foot-brand">
+    <a class="brand" href="/" aria-label="Theto home"><svg aria-hidden="true"><use href="#mark"/></svg>Theto</a>
+    <p>Made for curious minds.</p>
+  </div>
+  <nav aria-label="Footer">
+    <a href="https://theto.joelr2.chatgpt.site/demo/biology">Biology lesson</a>
+    <a href="https://theto.joelr2.chatgpt.site/internships">Internships</a>
+    <a href="https://www.instagram.com/trytheto/">Instagram @trytheto</a>
+    <a href="https://theto.joelr2.chatgpt.site/?login=1">Invited or owner? Sign in</a>
+    <button type="button" data-dialog="terms-dialog">Terms of Service</button>
+    <button type="button" data-dialog="privacy-dialog">Privacy Policy</button>
+  </nav>
+</footer>
+
+<dialog id="film-dialog" aria-label="The Theto film">
+  <button class="dialog-close" type="button">Close</button>
+  <video controls playsinline preload="none" width="1920" height="1080" src="https://theto.joelr2.chatgpt.site/theto-what-if-film-v2.mp4" poster="https://theto.joelr2.chatgpt.site/theto-what-if-poster-v2.webp"></video>
+</dialog>
+<dialog id="terms-dialog" aria-labelledby="terms-h"><button class="dialog-close" type="button">Close</button><h2 id="terms-h">Terms of Service</h2><p>Theto is a study tool. Use your own account, follow school rules, and share only materials you have permission to use. AI answers, drawings and scores can be incorrect; check important work against your course sources. Features and limits may change. There is no paid subscription at this time.</p></dialog>
+<dialog id="privacy-dialog" aria-labelledby="privacy-h"><button class="dialog-close" type="button">Close</button><h2 id="privacy-h">Privacy Policy</h2><p>When you join the waitlist, Theto stores your name and email to contact you about access. The public demo uses an anonymous browser identifier to track its allowance and stores any feedback you submit. For invited accounts, your whiteboards, study materials and lesson history are stored for use across devices. Tutoring requests may send relevant material, audio and board images to OpenAI. You can delete your account in Settings. An anonymous spending total and a keyed email fingerprint are retained to prevent repeat free trials.</p><p>Read the <a href="https://openai.com/policies/privacy-policy/">OpenAI privacy policy</a>.</p></dialog>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
